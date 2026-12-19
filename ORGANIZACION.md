@@ -21,19 +21,31 @@ Actualización: 19/12/2026 (se revisa cada 3 días)
 │
 ├── 3. HERRAMIENTAS EN ESTE REPOSITORIO
 │   │
-│   ├── orden-disco-ef — v1.1 (19/12/2026) — auditoría y orden de discos
-│   │   ├── Uso: inventario, duplicados a cuarentena, cruce de documentos y Excel por
-│   │   │   empresa/concepto/nombre, estudios parecidos, PSD/CDR, fotos y videos
-│   │   │   (familia, iglesia y eventos, revisar). Simula primero, nunca borra, se deshace.
+│   ├── orden-disco-ef — v1.1 (19/12/2026) — auditor y organizador de discos
+│   │   ├── Uso: inventariar carpetas o discos, encontrar duplicados, cruzar documentos
+│   │   │   y Excel por empresa o concepto, clasificar diseños PSD/CDR y separar fotos
+│   │   │   y videos de familia de los de iglesia y eventos.
+│   │   ├── Modo seguro: primero simula, nunca borra (cuarentena), todo se puede deshacer.
+│   │   │   Corre en la PC; ningún archivo se sube a internet.
 │   │   ├── Entrada única: herramientas/orden-disco-ef/SKILL.md.
-│   │   ├── SCRIPTS (Python 3): inventario, duplicados, coincidencias, diseno, personas,
-│   │   │   fotos, revisar (pantalla Sí/No), videos, plan, ejecutar, deshacer.
-│   │   ├── CARAS: OpenCV YuNet (MIT) + SFace (Apache 2.0), apto para uso comercial;
-│   │   │   agrupa caras solo y el usuario solo pone nombres. insightface opcional.
-│   │   ├── MCP copiados: Filesystem oficial, file-system-mcp-server, fast-filesystem-mcp.
-│   │   ├── LICENCIAS: MIT y Apache 2.0 (insightface opcional: modelos no comerciales).
-│   │   └── Requiere gratis: scikit-learn, pypdf, python-docx, openpyxl, psd-tools,
-│   │       opencv-python, numpy, ffmpeg.
+│   │   ├── SCRIPTS (Python 3)
+│   │   │   ├── inventario.py, duplicados.py, coincidencias.py (TF-IDF, desde cero).
+│   │   │   ├── diseno.py (PSD con psd-tools), fotos.py, videos.py.
+│   │   │   ├── caras.py y personas.py → agrupa caras; solo hay que poner nombres.
+│   │   │   ├── revisar.py → pantalla de revisión Sí/No.
+│   │   │   └── plan.py → ejecutar.py → deshacer.py.
+│   │   ├── SERVIDORES MCP DE ARCHIVOS (en mcp/)
+│   │   │   ├── Filesystem oficial v2.5.0 → MIT / Apache 2.0.
+│   │   │   ├── file-system-mcp-server → MIT.
+│   │   │   └── fast-filesystem-mcp v3.5.2 → Apache 2.0.
+│   │   ├── CARAS: OpenCV YuNet (MIT) + SFace (Apache 2.0), uso comercial permitido;
+│   │   │   modelos se descargan solos con verificación SHA-256.
+│   │   │   insightface opcional: modelos SOLO uso no comercial.
+│   │   ├── Dependencias: pip install scikit-learn pypdf python-docx openpyxl
+│   │   │   psd-tools==1.28.0 opencv-python numpy; ffmpeg para videos.
+│   │   ├── LICENCIAS: textos en licencias/.
+│   │   └── Cómo usar: copiar a .claude/skills/ y pedir "ordena mi disco";
+│   │       en la app de Claude hace falta Desktop con un MCP de mcp/ o la terminal.
 │   │
 │   └── editor-ef — v2.0 (19/12/2026) — super skill editorial
 │       ├── Uso: idear, planificar y escribir libros; humanizar sin rastros de IA;
@@ -62,6 +74,7 @@ Actualización: 19/12/2026 (se revisa cada 3 días)
 │   │   ├── Blender → GPL. Modelado, render y animación.
 │   │   └── FreeCAD → LGPL. Diseño paramétrico y planos.
 │   ├── Imagen y video
+│   │   ├── OpenCV → Apache 2.0. Visión por computadora (caras en orden-disco-ef).
 │   │   ├── ComfyUI → GPL-3.0. Generación de imágenes con modelos locales
 │   │   │   (usa tarjeta de video: solo con autorización del titular).
 │   │   └── DaVinci Resolve → gratuito, pero NO libre (licencia propietaria).
