@@ -17,9 +17,27 @@ Actualización: 19/12/2026 (se revisa cada 3 días)
 │   │   o muy usada y revisada. Anotar licencia y versión en cada README.
 │   ├── Una carpeta por herramienta: herramientas/<nombre>/ con su README.md.
 │   ├── Mejorar sin quitar: no borrar funciones que ya andan.
-│   └── Al terminar: actualizar AVANCE.md y este archivo, y push a main.
+│   └── Al terminar: actualizar AVANCE.md, este archivo y HERRAMIENTAS.txt, y push a main.
 │
-├── 3. HERRAMIENTAS EN ESTE REPOSITORIO
+├── 3. HERRAMIENTAS EN ESTE REPOSITORIO   (lista corta en HERRAMIENTAS.txt)
+│   │
+│   ├── revisor-ef — v1.0 (19/12/2026) — control de calidad y corrección
+│   │   ├── Uso: ver si una app o web funciona, informe de fallas con capturas y pasos,
+│   │   │   quitar el aspecto de IA del diseño y corregir solo lo aprobado.
+│   │   ├── Entrada única: herramientas/revisor-ef/SKILL.md.
+│   │   ├── 01-recorrido: replica-test, dogfood + agent-browser, webapp-testing.
+│   │   ├── 02-diseno-humano: Hallmark, unslop, impeccable, taste-design, frontend-design.
+│   │   └── LICENCIAS: MIT, Apache 2.0 y CC BY 4.0 (unslop), textos en licencias/.
+│   │
+│   ├── impronta-ef — v1.0 (19/12/2026) — ingeniería inversa con sello propio
+│   │   ├── Uso: estudiar un producto ajeno, reconstruirlo desde cero, mejorarlo con las
+│   │   │   quejas de sus usuarios y lanzarlo con marca propia. Imita, no copia código.
+│   │   ├── Entrada única: herramientas/impronta-ef/SKILL.md.
+│   │   ├── 01-ingenieria-inversa: replica-recon, replica-entrepreneur,
+│   │   │   reverse-engineer-marketing, competitor-profiling, extract-design-md, design-md.
+│   │   ├── 02-construccion: replica-architect, design, build, backend, test, diff.
+│   │   ├── 03-impronta-y-lanzamiento: replica-brand, launch, deploy.
+│   │   └── LICENCIAS: MIT y Apache 2.0, textos en licencias/.
 │   │
 │   ├── orden-disco-ef — v1.1 (19/12/2026) — auditor y organizador de discos
 │   │   ├── Uso: inventariar carpetas o discos, encontrar duplicados, cruzar documentos
