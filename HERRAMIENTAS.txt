@@ -1,24 +1,4 @@
-HERRAMIENTAS UNIFICADAS (varias skills juntas en una sola)
-Se actualiza después de cada creación. Carpeta de cada una: herramientas/<nombre>/
-
-1. editor-ef      Escribir, editar y publicar libros: ideas, capítulos, quitar rastros de IA,
-                  edición en 3 pasadas, portadas e imágenes, exportar a EPUB, Word y PDF.
-                  Une: Claude-Book, claude-book-skill, book-editor, humanizer, copy-editing,
-                  egm-review, canvas-design.
-
-2. orden-disco-ef Ordenar discos duros: duplicados, documentos y Excel por empresa o tema,
-                  diseños PSD y CDR, fotos y videos (familia o iglesia). Simula antes, nunca borra.
-                  Une: servidores MCP de archivos (oficial, file-system-mcp-server,
-                  fast-filesystem-mcp), psd-tools, OpenCV YuNet y SFace, scripts propios.
-
-3. revisor-ef     Revisar si un producto (app o web) funciona bien y corregirlo: recorrido
-                  pantalla por pantalla, informe de fallas, quitar el aspecto de IA del diseño.
-                  Une: replica-test, dogfood, agent-browser, webapp-testing, Hallmark, unslop,
-                  impeccable, taste-design, frontend-design.
-
-4. impronta-ef    Estudiar el producto de otro (ingeniería inversa), reconstruirlo desde cero,
-                  mejorarlo y lanzarlo con nuestra marca. Imita la idea, nunca copia el código.
-                  Une: las 11 skills de Replica, reverse-engineer-marketing,
-                  competitor-profiling, extract-design-md, design-md.
-
-Última actualización: 19/12/2026
+editor-ef - Para escribir, editar y publicar libros.
+orden-disco-ef - Para ordenar discos duros: documentos, Excel, diseños, fotos y videos.
+revisor-ef - Para revisar si una app o página funciona bien y corregirla.
+impronta-ef - Para estudiar el producto de otro y lanzar nuestra propia versión con nuestra marca.
