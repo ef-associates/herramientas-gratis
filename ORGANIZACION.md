@@ -21,6 +21,18 @@ Actualización: 19/12/2026 (se revisa cada 3 días)
 │
 ├── 3. HERRAMIENTAS EN ESTE REPOSITORIO
 │   │
+│   ├── orden-disco-ef — v1.0 (19/12/2026) — auditoría y orden de discos
+│   │   ├── Uso: inventario, duplicados a cuarentena, cruce de documentos y Excel por
+│   │   │   empresa/concepto/nombre, estudios parecidos, PSD/CDR, fotos y videos
+│   │   │   (familia, iglesia y eventos, revisar). Simula primero, nunca borra, se deshace.
+│   │   ├── Entrada única: herramientas/orden-disco-ef/SKILL.md.
+│   │   ├── SCRIPTS (Python 3): inventario, duplicados, coincidencias, diseno, fotos,
+│   │   │   videos, plan, ejecutar, deshacer.
+│   │   ├── MCP copiados: Filesystem oficial, file-system-mcp-server, fast-filesystem-mcp.
+│   │   ├── LICENCIAS: MIT y Apache 2.0; insightface con modelos solo no comerciales.
+│   │   └── Requiere gratis: scikit-learn, pypdf, python-docx, openpyxl, psd-tools,
+│   │       insightface, onnxruntime, opencv, ffmpeg.
+│   │
 │   └── editor-ef — v2.0 (19/12/2026) — super skill editorial
 │       ├── Uso: idear, planificar y escribir libros; humanizar sin rastros de IA;
 │       │   editar en 3 pasadas; revisar continuidad; portadas; exportar.
