@@ -2,7 +2,7 @@
 """Paso 6: arma el plan de movimientos (dry-run, no mueve nada).
 
 Uso: python3 plan.py --destino RUTA/DISCO_ORDENADO [--reportes _reportes]
-Lee los reportes de los pasos anteriores que existan (inventario, duplicados, coincidencias,
+Lee los reportes de los pasos anteriores que existan (inventario, duplicados, coincidencias, correcciones,
 grupos, diseno, fotos, videos) y escribe _reportes/plan_movimientos.csv con origen, destino y motivo,
 más un resumen de impacto en pantalla. Los archivos de tipo "otro" no se tocan.
 """
@@ -42,6 +42,9 @@ def main():
     grupos = cargar(R, "grupos_excel_estudios.json") or {}
     dis = {x["ruta"]: x for x in (cargar(R, "diseno.csv") or [])}
     fot = {x["ruta"]: x for x in (cargar(R, "fotos.csv") or [])}
+    for c in cargar(R, "correcciones.csv") or []:  # decisiones tomadas en revisar.html
+        if c["ruta"] in fot:
+            fot[c["ruta"]] = dict(fot[c["ruta"]], destino=c["destino"], personas="corregido a mano")
     vid = {x["ruta"]: x for x in (cargar(R, "videos.csv") or [])}
 
     raiz_comun = os.path.commonpath([f["ruta"] for f in inv]) if inv else ""

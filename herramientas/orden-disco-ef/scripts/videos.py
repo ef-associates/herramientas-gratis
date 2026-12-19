@@ -2,14 +2,14 @@
 """Paso 5b: clasificar videos (solo lectura, todo local).
 
 Uso: python3 videos.py _reportes/inventario.csv [--referencias CARPETA_REF] [-o _reportes/videos.csv]
-       [--cuadros 6] [--umbral 0.45] [--grupal 5]
+       [--cuadros 6] [--motor opencv|insightface] [--umbral N] [--grupal 5]
 
 - Lee duración, resolución y fecha de grabación con ffprobe (gratis, viene con ffmpeg).
 - Ordena por año y mes de grabación (si no hay fecha interna, usa la fecha del archivo).
 - Con --referencias: toma --cuadros fotogramas repartidos en el video, busca rostros con el mismo
   modelo que fotos.py y propone familia_confirmada / revisar_grupales / iglesia_y_eventos / revisar_manual.
 - Marca como "clip_corto" los videos de menos de 15 s (suelen ser pruebas o WhatsApp).
-Requiere: ffmpeg/ffprobe. Para rostros, lo mismo que fotos.py.
+Requiere: ffmpeg/ffprobe. Para caras, lo mismo que fotos.py (motor OpenCV por defecto, apto para uso comercial).
 """
 import argparse
 import json
@@ -55,15 +55,17 @@ def main():
     ap.add_argument("--referencias", default="")
     ap.add_argument("-o", default="_reportes/videos.csv")
     ap.add_argument("--cuadros", type=int, default=6)
-    ap.add_argument("--umbral", type=float, default=0.45)
+    ap.add_argument("--motor", default="opencv", choices=["opencv", "insightface"])
+    ap.add_argument("--umbral", type=float, default=None)
     ap.add_argument("--grupal", type=int, default=5)
     a = ap.parse_args()
 
     app = refs = None
     if a.referencias:
         from fotos import cargar_modelo, referencias
-        app = cargar_modelo()
+        app = cargar_modelo(a.motor)
         refs = referencias(app, a.referencias)
+        a.umbral = a.umbral or app.umbral
         if not refs:
             raise SystemExit("No se detectó ningún rostro en las fotos de referencia.")
 

@@ -5,7 +5,7 @@ description: Auditor y organizador de discos duros en una sola skill. Usar para 
 
 # orden-disco-ef: auditoría y orden de discos
 
-Une en una herramienta: los servidores MCP de archivos (oficial Filesystem, file-system-mcp-server y fast-filesystem-mcp, copiados en `mcp/`), psd-tools, insightface y un análisis de similitud de documentos, más scripts propios que hacen el trabajo de punta a punta. Todo corre en la computadora del usuario: ningún archivo se sube a internet.
+Une en una herramienta: los servidores MCP de archivos (oficial Filesystem, file-system-mcp-server y fast-filesystem-mcp, copiados en `mcp/`), psd-tools, reconocimiento de caras con OpenCV YuNet + SFace (apto para uso comercial; insightface opcional) y un análisis de similitud de documentos, más scripts propios que hacen el trabajo de punta a punta. Todo corre en la computadora del usuario: ningún archivo se sube a internet.
 
 Rutas relativas a la carpeta de la skill. Scripts en `scripts/` (Python 3).
 
@@ -46,9 +46,10 @@ INSTALACIÓN (una vez, todo gratis)
 ============================================================
 
 ```
-pip install scikit-learn pypdf python-docx openpyxl psd-tools==1.28.0 insightface==2.2 onnxruntime opencv-python-headless numpy
+pip install scikit-learn pypdf python-docx openpyxl psd-tools==1.28.0 opencv-python numpy
 ```
-Además ffmpeg (incluye ffprobe) para los videos.
+Además ffmpeg (incluye ffprobe) para los videos. Los modelos de caras (YuNet 0,2 MB y SFace 37 MB) se descargan solos la primera vez desde opencv/opencv_zoo y se verifican con SHA-256.
+Opcional, más preciso pero solo uso no comercial: `pip install insightface==2.2 onnxruntime` y usar `--motor insightface`.
 
 ============================================================
 FLUJO (cada paso es un script; los pasos 1 a 6 solo leen)
@@ -65,8 +66,12 @@ Ejecutar desde `scripts/`. `R` = carpeta de reportes (por defecto `_reportes`, c
    - `grupos_excel_estudios.json`: estudios parecidos (TF-IDF + coseno, umbral ajustable con `--umbral`) y Excel/CSV con las mismas columnas u hojas.
 4. Diseño: `python3 diseno.py R/inventario.csv -o R/diseno.csv --miniaturas R/miniaturas`
    PSD por tamaño, modo de color y capas; CDR con miniatura interna se agrupan, el resto a revisión manual.
-5. Fotos: `python3 fotos.py R/inventario.csv --referencias REF -o R/fotos.csv`
+5a. Personas (arma las referencias sin esfuerzo): `python3 personas.py R/inventario.csv -o R/personas`
+   Agrupa solas las caras parecidas en carpetas grupo_001, grupo_002... El usuario solo RENOMBRA cada carpeta con el nombre de la persona; la gente de iglesia o eventos se renombra `iglesia_...`, `evento_...` u `otros_...`; lo que no sirve se deja como está. Esa carpeta pasa a ser REF.
+5b. Fotos: `python3 fotos.py R/inventario.csv --referencias REF -o R/fotos.csv`
    familia_confirmada, revisar_grupales, iglesia_y_eventos o revisar_manual.
+5c. Revisión Sí/No: `python3 revisar.py --reportes R`
+   Crea `R/revisar.html` (se abre con doble clic, sin internet) con las fotos dudosas y botones Familia / Iglesia y eventos / Dejar. "Guardar correcciones" descarga `correcciones.csv`; ponerlo en R y plan.py lo respeta.
 6. Videos: `python3 videos.py R/inventario.csv --referencias REF -o R/videos.csv`
    Fecha de grabación, duración y resolución; con referencias revisa 6 cuadros por video y usa las mismas categorías que las fotos. Marca los clips de menos de 15 s.
 7. Plan (simulación): `python3 plan.py --destino RUTA/DISCO_ORDENADO --reportes R`
@@ -116,6 +121,6 @@ LÍMITES QUE HAY QUE DECIR
 ============================================================
 
 - CorelDRAW (.cdr) es un formato cerrado: sin miniatura interna no se puede ver su contenido.
-- El reconocimiento facial puede fallar con fotos oscuras, de perfil, de niños que crecieron o con muchas personas: por eso existe `revisar_grupales`. Si hay muchos errores, ajustar `--umbral` (más alto = más estricto) o agregar más fotos de referencia.
-- Los modelos de insightface son solo para uso no comercial: sirven para ordenar las fotos propias, no para un producto de pago.
+- El reconocimiento facial puede fallar con fotos oscuras, de perfil, de niños que crecieron o con muchas personas: por eso existen `revisar_grupales` y la pantalla `revisar.html`. Para niños, poner en su carpeta de referencia recortes de varias edades (personas.py suele separarlos en grupos distintos: juntarlos en una carpeta). Si hay muchos errores, ajustar `--umbral` (más alto = más estricto; por defecto 0,363).
+- Motor por defecto OpenCV YuNet (MIT) + SFace (Apache 2.0): se puede usar en productos de pago. El motor opcional insightface es solo para uso no comercial.
 - Los PDF escaneados (imagen, sin texto) no se pueden cruzar por contenido sin OCR; quedan en `otros/` o se agrupan por nombre.
