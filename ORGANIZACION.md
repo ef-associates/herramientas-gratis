@@ -1,0 +1,90 @@
+ORGANIZACIÓN PÚBLICA
+HERRAMIENTAS GRATIS — guía de lo disponible para usar
+Repositorio público: sin cuentas, correos, claves ni datos internos
+Actualización: 19/12/2026 (se revisa cada 3 días)
+│
+├── 1. PARA QUÉ SIRVE
+│   ├── Tener a mano, en un solo lugar, todo lo gratuito y libre que se puede reutilizar
+│   │   en cualquier proyecto: skills, scripts, programas y servicios con plan gratis.
+│   ├── Cualquier IA (Claude, Codex, OpenCode u otra) lo lee antes de buscar
+│   │   o instalar algo nuevo: primero lo que ya está aquí.
+│   └── La organización interna (cuentas, tablero, esquema privado) vive en otro
+│       repositorio privado y nunca se copia aquí.
+│
+├── 2. REGLAS (resumen de AGENTS.md)
+│   ├── Nada privado: contraseñas, claves, tokens, correos, clientes, nombres de cuentas.
+│   ├── Solo gratis y con licencia libre (MIT, Apache, BSD, GPL…), de fuente oficial
+│   │   o muy usada y revisada. Anotar licencia y versión en cada README.
+│   ├── Una carpeta por herramienta: herramientas/<nombre>/ con su README.md.
+│   ├── Mejorar sin quitar: no borrar funciones que ya andan.
+│   └── Al terminar: actualizar AVANCE.md y este archivo, y push a main.
+│
+├── 3. HERRAMIENTAS EN ESTE REPOSITORIO
+│   │
+│   └── editor-ef — v2.0 (19/12/2026) — super skill editorial
+│       ├── Uso: idear, planificar y escribir libros; humanizar sin rastros de IA;
+│       │   editar en 3 pasadas; revisar continuidad; portadas; exportar.
+│       ├── Entrada única: herramientas/editor-ef/SKILL.md (elige el módulo).
+│       ├── MÓDULOS
+│       │   ├── 01-arquitectura → Claude-Book (ideación, análisis, biblia, planificador,
+│       │   │   escritor) y claude-book-skill (no ficción, voz del autor, español).
+│       │   ├── 02-humanizador → humanizer y mejora de variedad (Claude-Book).
+│       │   ├── 03-edicion → book-editor, copy-editing, egm-review
+│       │   │   (revisores aislados) y revisores de continuidad y personajes.
+│       │   ├── 04-portada → canvas-design (PNG/PDF).
+│       │   └── 05-produccion → estilo EPUB y compilación.
+│       ├── SCRIPTS (Python 3)
+│       │   ├── check_tells_es.py → detector de rastros de IA en español (propio).
+│       │   ├── check_tells.py y prose_stats.py → rastros y estadísticas de prosa.
+│       │   ├── style_checker.py → linter de estilo.
+│       │   └── compile_book.py → compilar el libro.
+│       ├── LICENCIAS: MIT y Apache 2.0, textos en licencias/.
+│       ├── Opcionales gratis: python-docx (MIT), Pandoc (GPL), Calibre (GPL).
+│       └── Cómo usar: copiar la carpeta a .claude/skills/ o subirla comprimida
+│           como skill; luego pedir en lenguaje normal.
+│
+├── 4. PROGRAMAS GRATUITOS DISPONIBLES (fuera del repo, para usar)
+│   ├── 3D y diseño técnico
+│   │   ├── Blender → GPL. Modelado, render y animación.
+│   │   └── FreeCAD → LGPL. Diseño paramétrico y planos.
+│   ├── Imagen y video
+│   │   ├── ComfyUI → GPL-3.0. Generación de imágenes con modelos locales
+│   │   │   (usa tarjeta de video: solo con autorización del titular).
+│   │   └── DaVinci Resolve → gratuito, pero NO libre (licencia propietaria).
+│   ├── Libros y documentos
+│   │   ├── Pandoc → GPL. Conversión Markdown ↔ DOCX, EPUB, PDF.
+│   │   └── Calibre → GPL. EPUB, MOBI, AZW3.
+│   ├── Programación y datos
+│   │   ├── Git → GPL-2.0.
+│   │   ├── Python 3 → licencia PSF.
+│   │   ├── PostgreSQL → licencia PostgreSQL. Pruebas locales.
+│   │   └── OpenCode → MIT. Agente de programación con modelos gratuitos.
+│   └── Seguridad
+│       └── KeePassXC → GPL. Gestor de contraseñas cifrado y local.
+│
+├── 5. SERVICIOS EN LA NUBE CON PLAN GRATUITO
+│   │   Usar el plan gratis hasta que haya ingresos. Límites: ver la web oficial,
+│   │   cambian seguido.
+│   ├── GitHub Free → repositorios, Actions (minutos gratis limitados).
+│   ├── Cloudflare → Workers, Pages, D1 y KV tienen capa gratuita.
+│   ├── Supabase Free → Postgres, autenticación y almacenamiento.
+│   ├── Neon Free → Postgres serverless.
+│   └── Resend Free → envío de correo desde apps (un dominio por equipo).
+│
+├── 6. DIRECTORIOS DE CONSULTA (solo enlaces, no se copian)
+│   ├── github.com/anthropics/skills → skills oficiales (Apache 2.0).
+│   ├── github.com/ComposioHQ/awesome-claude-skills
+│   └── github.com/travisvn/awesome-claude-skills
+│
+├── 7. CÓMO AGREGAR UNA HERRAMIENTA
+│   ├── Confirmar que es gratis, con licencia libre y de fuente confiable.
+│   ├── Crear herramientas/<nombre>/ con README: qué hace, origen, licencia,
+│   │   versión o fecha de la copia y cómo usarla. Copiar el texto de la licencia.
+│   ├── Sumarla al apartado 3 de este archivo.
+│   └── Actualizar AVANCE.md y push a main.
+│
+└── 8. MANTENIMIENTO
+    ├── Revisión automática cada 3 días: compara herramientas/ con este archivo,
+    │   agrega lo nuevo, corrige lo cambiado y actualiza la fecha.
+    ├── Verifica que no haya datos privados en el repositorio.
+    └── No borra herramientas ni funciones sin autorización del titular.
