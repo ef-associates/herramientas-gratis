@@ -27,7 +27,9 @@ Actualización: 19/12/2026 (se revisa cada 3 días)
 │   │   ├── Entrada única: herramientas/revisor-ef/SKILL.md.
 │   │   ├── 01-recorrido: replica-test, dogfood + agent-browser, webapp-testing.
 │   │   ├── 02-diseno-humano: Hallmark, unslop, impeccable, taste-design, frontend-design.
-│   │   └── LICENCIAS: MIT, Apache 2.0 y CC BY 4.0 (unslop), textos en licencias/.
+│   │   ├── LICENCIAS: MIT, Apache 2.0 y CC BY 4.0 (unslop), textos en licencias/.
+│   │   └── Cómo usar: copiar revisor-ef/ a .claude/skills/ y pedir "revisa esta app",
+│   │       "recórrela" o "quítale el aspecto de IA".
 │   │
 │   ├── impronta-ef — v1.0 (19/12/2026) — ingeniería inversa con sello propio
 │   │   ├── Uso: estudiar un producto ajeno, reconstruirlo desde cero, mejorarlo con las
@@ -37,7 +39,9 @@ Actualización: 19/12/2026 (se revisa cada 3 días)
 │   │   │   reverse-engineer-marketing, competitor-profiling, extract-design-md, design-md.
 │   │   ├── 02-construccion: replica-architect, design, build, backend, test, diff.
 │   │   ├── 03-impronta-y-lanzamiento: replica-brand, launch, deploy.
-│   │   └── LICENCIAS: MIT y Apache 2.0, textos en licencias/.
+│   │   ├── LICENCIAS: MIT y Apache 2.0, textos en licencias/.
+│   │   └── Cómo usar: copiar impronta-ef/ a .claude/skills/ y pedir "quiero mi versión
+│   │       de X", "mapea esta app" o "ponle nuestra marca".
 │   │
 │   ├── orden-disco-ef — v1.1 (19/12/2026) — auditor y organizador de discos
 │   │   ├── Uso: inventariar carpetas o discos, encontrar duplicados, cruzar documentos

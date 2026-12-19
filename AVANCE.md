@@ -6,5 +6,6 @@ Hecho (19/12/2026): ORGANIZACION.md — guía pública en árbol de todo lo grat
 Hecho (19/12/2026): herramientas/orden-disco-ef/ — auditoría y orden de discos (documentos, Excel, PSD/CDR, fotos y videos), modo seguro con simulación, cuarentena y deshacer.
 Hecho (19/12/2026): orden-disco-ef v1.1 — caras con OpenCV YuNet+SFace (uso comercial OK), personas.py (agrupa caras, solo poner nombres) y revisar.py (pantalla Sí/No).
 Hecho (19/12/2026): revisor-ef (control de calidad y corrección: replica-test, dogfood, webapp-testing, Hallmark, unslop, impeccable, taste-design, frontend-design) e impronta-ef (ingeniería inversa con sello propio: Replica completa, reverse-engineer-marketing, competitor-profiling, extract-design-md, design-md), bajadas de sus repos originales. Nuevo HERRAMIENTAS.txt con la lista corta.
+Hecho (19/12/2026): revisión automática — ORGANIZACION.md suma "Cómo usar" de revisor-ef e impronta-ef; control de seguridad sin hallazgos.
 Próximo: sumar más herramientas, cada una en herramientas/<nombre>/.
 Cómo continuar: leer AGENTS.md, agregar la carpeta de la herramienta con su README y hacer push.
