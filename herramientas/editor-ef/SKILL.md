@@ -7,7 +7,7 @@ description: Super herramienta editorial en una sola skill. Usar para idear, pla
 
 Esta skill une en una sola herramienta todas las skills de la lista: Claude-Book (multiagente de novela), claude-book-skill (no ficción y compilación), book-editor y humanizer (edición por capas y limpieza de IA), copy-editing (pulir sin rehacer), egm-review (revisión crítica con revisores aislados), canvas-design (portadas y carteles) y las reglas de ahorro de tokens.
 
-El archivo es el director: decide qué módulo usar y le dice a la IA qué archivo de `modulos/` leer. Los textos originales de cada skill están copiados completos dentro de `modulos/` (licencias en `licencias/`). No cargar un módulo que la tarea no pida.
+El archivo es el director: decide qué módulo usar y le dice a la IA qué archivo de `modulos/` leer. Cada skill original está copiada completa dentro de `modulos/`; su archivo principal se llama `GUIA.md` (antes SKILL.md) para que todo quede como una sola skill. Licencias en `licencias/`. No cargar un módulo que la tarea no pida.
 
 Todas las rutas de este archivo son relativas a la carpeta de la skill.
 
@@ -54,24 +54,24 @@ MAPA: QUÉ PEDIDO USA QUÉ MÓDULO Y QUÉ ARCHIVO LEER
 
 | Pedido | Módulo | Archivo a leer (solo ese) |
 |---|---|---|
-| Idea de libro desde cero, premisa, títulos | 1 | `modulos/01-arquitectura/claude-book/story-ideator/SKILL.md` |
-| Analizar un libro o manuscrito existente | 1 | `modulos/01-arquitectura/claude-book/book-analyzer/SKILL.md` |
-| Unir o actualizar la biblia | 1 | `modulos/01-arquitectura/claude-book/bible-merger/SKILL.md` |
-| Libro de no ficción (método, ensayo, memoria, negocio) | 1 | `modulos/01-arquitectura/claude-book-skill/SKILL.md` |
+| Idea de libro desde cero, premisa, títulos | 1 | `modulos/01-arquitectura/claude-book/story-ideator/GUIA.md` |
+| Analizar un libro o manuscrito existente | 1 | `modulos/01-arquitectura/claude-book/book-analyzer/GUIA.md` |
+| Unir o actualizar la biblia | 1 | `modulos/01-arquitectura/claude-book/bible-merger/GUIA.md` |
+| Libro de no ficción (método, ensayo, memoria, negocio) | 1 | `modulos/01-arquitectura/claude-book-skill/GUIA.md` |
 | Cargar material previo del autor (notas, audios, textos) | 1 | `modulos/01-arquitectura/claude-book-skill/references/ingestion.md` |
 | Copiar la voz del autor | 1 y 2 | `modulos/01-arquitectura/claude-book-skill/references/style-analysis.md` |
 | Planificar un capítulo | 1 | `modulos/01-arquitectura/claude-book/agents/chapter-planner.md` |
 | Escribir un capítulo | 1 | `modulos/01-arquitectura/claude-book/agents/chapter-writer.md` + `.../claude-book-skill/references/writing-rules.md` (+ `references/lang/es.md` si es en español) |
-| Humanizar, quitar lo que suena a IA | 2 | `modulos/02-humanizador/humanizer/SKILL.md` (patrones en `reference/patterns.md`) |
-| Texto plano o predecible, darle variedad | 2 | `modulos/02-humanizador/claude-book/perplexity-improver/SKILL.md` |
+| Humanizar, quitar lo que suena a IA | 2 | `modulos/02-humanizador/humanizer/GUIA.md` (patrones en `reference/patterns.md`) |
+| Texto plano o predecible, darle variedad | 2 | `modulos/02-humanizador/claude-book/perplexity-improver/GUIA.md` |
 | Revisar estilo contra reglas | 2 | `modulos/02-humanizador/claude-book/agents/style-linter.md` |
-| Edición completa por capas | 3 | `modulos/03-edicion/book-editor/SKILL.md` (detalle en `reference/`) |
-| Pulir un texto corto sin rehacerlo | 3 | `modulos/03-edicion/copy-editing/SKILL.md` |
+| Edición completa por capas | 3 | `modulos/03-edicion/book-editor/GUIA.md` (detalle en `reference/`) |
+| Pulir un texto corto sin rehacerlo | 3 | `modulos/03-edicion/copy-editing/GUIA.md` |
 | Revisar continuidad (ficción) | 3 | `modulos/03-edicion/claude-book/agents/continuity-reviewer.md` |
 | Revisar personajes (ficción) | 3 | `modulos/03-edicion/claude-book/agents/character-reviewer.md` |
 | Actualizar el estado tras cada capítulo (ficción) | 3 | `modulos/03-edicion/claude-book/agents/state-updater.md` |
-| Crítica profunda de un documento con revisores aislados | 3 | `modulos/03-edicion/egm/skills/egm-review/SKILL.md` (ciclo: `egm-review-loop`, resolución: `egm-resolve`) |
-| Portada, cartel, imagen de concepto, render | 4 | Sección Módulo 4 de este archivo + `modulos/04-portada/canvas-design/SKILL.md` |
+| Crítica profunda de un documento con revisores aislados | 3 | `modulos/03-edicion/egm/skills/egm-review/GUIA.md` (ciclo: `egm-review-loop`, resolución: `egm-resolve`) |
+| Portada, cartel, imagen de concepto, render | 4 | Sección Módulo 4 de este archivo + `modulos/04-portada/canvas-design/GUIA.md` |
 | Compilar, maquetar y exportar | 5 | Sección Módulo 5 de este archivo + `scripts/compile_book.py` |
 
 ============================================================
@@ -81,7 +81,7 @@ MÓDULO 1: ARQUITECTURA Y ESCRITURA
 1. Biblia primero (`manuscrito/00-biblia.md`): promesa (qué gana el lector), lector ideal, tono y voz, glosario, índice y arco. En ficción además: personajes, mundo, reglas y línea de tiempo.
 2. Un capítulo por archivo. Cada capítulo: una idea central, arco claro (entrada, desarrollo, giro o ejemplo, salida) y puente al siguiente.
 3. Ciclo por capítulo (ficción): planificar (chapter-planner) → escribir (chapter-writer) → revisar estilo (style-linter) → continuidad y personajes (Módulo 3) → actualizar `estado/` (state-updater).
-4. No ficción: seguir el flujo de `claude-book-skill/SKILL.md` (ingesta, análisis de voz, plan, redacción, compilación).
+4. No ficción: seguir el flujo de `modulos/01-arquitectura/claude-book-skill/GUIA.md` (ingesta, análisis de voz, plan, redacción, compilación).
 5. Si falta información del autor (anécdotas, datos, postura), preguntar; nunca inventar hechos.
 
 ============================================================
@@ -125,7 +125,7 @@ Convierte título, subtítulo, pasaje, concepto o ficha técnica en una imagen l
    - Portada comercial: zona superior para título, foco central fuerte, zona inferior para autor y sello, márgenes libres.
 3. Sistema visual: paleta HEX (dominante, secundario, acento), tipografía legible en miniatura, zonas seguras.
 4. Prompt (en inglés): estilo y medio; sujeto y composición; materiales, colores y texturas; luz y atmósfera; formato (2:3 o 3:4 portada, 16:9 render, 1:1 detalle); negativos (sin texto incrustado, sin piezas deformadas ni flotantes). El texto de la portada se compone aparte.
-5. Ejecución: con el generador de imágenes disponible; para la pieza final compuesta (texto + imagen, PNG o PDF) seguir `canvas-design/SKILL.md`.
+5. Ejecución: con el generador de imágenes disponible; para la pieza final compuesta (texto + imagen, PNG o PDF) seguir `modulos/04-portada/canvas-design/GUIA.md`.
 6. Entregables en `produccion/maquetacion/`: dirección de arte, composición, prompt final, maqueta completa (portada, lomo según páginas y papel, contraportada con gancho, sinopsis y bio). Para muebles: guía de armado.
 
 Siempre diseños originales, nunca copias de portadas, personajes o marcas existentes.

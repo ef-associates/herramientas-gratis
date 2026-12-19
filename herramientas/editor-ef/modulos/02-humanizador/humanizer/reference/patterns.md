@@ -1,7 +1,7 @@
 # General-prose AI-tell catalog (lookup reference)
 
 These are the surface and structural tells that apply across registers. The
-SKILL.md handles the book- and course-specific ones; this file is the full
+GUIA.md handles the book- and course-specific ones; this file is the full
 backstop, condensed from Wikipedia's "Signs of AI writing." Consult it — don't
 let it turn the edit back into a checklist. Always work voice-first.
 

@@ -1,6 +1,6 @@
 # Copy Editing Checklist
 
-Use this checklist alongside the Seven Sweeps Framework (see SKILL.md) as a final QA pass before delivering edited copy.
+Use this checklist alongside the Seven Sweeps Framework (see GUIA.md) as a final QA pass before delivering edited copy.
 
 ## Pick the Edit Mode
 
