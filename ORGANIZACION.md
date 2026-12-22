@@ -1,7 +1,7 @@
 ORGANIZACIÓN PÚBLICA
 HERRAMIENTAS GRATIS — guía de lo disponible para usar
 Repositorio público: sin cuentas, correos, claves ni datos internos
-Actualización: 19/12/2026 (se revisa cada 3 días)
+Actualización: 22/12/2026 (se revisa cada 3 días)
 │
 ├── 1. PARA QUÉ SIRVE
 │   ├── Tener a mano, en un solo lugar, todo lo gratuito y libre que se puede reutilizar
@@ -69,27 +69,38 @@ Actualización: 19/12/2026 (se revisa cada 3 días)
 │   │   └── Cómo usar: copiar a .claude/skills/ y pedir "ordena mi disco";
 │   │       en la app de Claude hace falta Desktop con un MCP de mcp/ o la terminal.
 │   │
-│   └── editor-ef — v2.0 (19/12/2026) — super skill editorial
-│       ├── Uso: idear, planificar y escribir libros; humanizar sin rastros de IA;
-│       │   editar en 3 pasadas; revisar continuidad; portadas; exportar.
-│       ├── Entrada única: herramientas/editor-ef/SKILL.md (elige el módulo).
-│       ├── MÓDULOS
-│       │   ├── 01-arquitectura → Claude-Book (ideación, análisis, biblia, planificador,
-│       │   │   escritor) y claude-book-skill (no ficción, voz del autor, español).
-│       │   ├── 02-humanizador → humanizer y mejora de variedad (Claude-Book).
-│       │   ├── 03-edicion → book-editor, copy-editing, egm-review
-│       │   │   (revisores aislados) y revisores de continuidad y personajes.
-│       │   ├── 04-portada → canvas-design (PNG/PDF).
-│       │   └── 05-produccion → estilo EPUB y compilación.
-│       ├── SCRIPTS (Python 3)
-│       │   ├── check_tells_es.py → detector de rastros de IA en español (propio).
-│       │   ├── check_tells.py y prose_stats.py → rastros y estadísticas de prosa.
-│       │   ├── style_checker.py → linter de estilo.
-│       │   └── compile_book.py → compilar el libro.
-│       ├── LICENCIAS: MIT y Apache 2.0, textos en licencias/.
-│       ├── Opcionales gratis: python-docx (MIT), Pandoc (GPL), Calibre (GPL).
-│       └── Cómo usar: copiar la carpeta a .claude/skills/ o subirla comprimida
-│           como skill; luego pedir en lenguaje normal.
+│   ├── editor-ef — v2.0 (19/12/2026) — super skill editorial
+│   │   ├── Uso: idear, planificar y escribir libros; humanizar sin rastros de IA;
+│   │   │   editar en 3 pasadas; revisar continuidad; portadas; exportar.
+│   │   ├── Entrada única: herramientas/editor-ef/SKILL.md (elige el módulo).
+│   │   ├── MÓDULOS
+│   │   │   ├── 01-arquitectura → Claude-Book (ideación, análisis, biblia, planificador,
+│   │   │   │   escritor) y claude-book-skill (no ficción, voz del autor, español).
+│   │   │   ├── 02-humanizador → humanizer y mejora de variedad (Claude-Book).
+│   │   │   ├── 03-edicion → book-editor, copy-editing, egm-review
+│   │   │   │   (revisores aislados) y revisores de continuidad y personajes.
+│   │   │   ├── 04-portada → canvas-design (PNG/PDF).
+│   │   │   └── 05-produccion → estilo EPUB y compilación.
+│   │   ├── SCRIPTS (Python 3)
+│   │   │   ├── check_tells_es.py → detector de rastros de IA en español (propio).
+│   │   │   ├── check_tells.py y prose_stats.py → rastros y estadísticas de prosa.
+│   │   │   ├── style_checker.py → linter de estilo.
+│   │   │   └── compile_book.py → compilar el libro.
+│   │   ├── LICENCIAS: MIT y Apache 2.0, textos en licencias/.
+│   │   ├── Opcionales gratis: python-docx (MIT), Pandoc (GPL), Calibre (GPL).
+│   │   └── Cómo usar: copiar la carpeta a .claude/skills/ o subirla comprimida
+│   │       como skill; luego pedir en lenguaje normal.
+│   │
+│   └── kit-n1 — v0.1.0 (20/12/2026) — conector propio para Gemini Notebook (en kit-n1/)
+│       ├── Uso: manejar cuadernos de Gemini Notebook desde apps o scripts por la API
+│       │   oficial (notebook.googleapis.com, versión preliminar).
+│       ├── Funciones: crear, leer, listar y renombrar cuadernos; agregar texto, enlace
+│       │   o PDF; leer, listar y esperar fuentes. Reintenta solo si hay límite (429).
+│       ├── Requisitos: Node 18+ o Workers, sin dependencias ni telemetría.
+│       ├── Credencial: token OAuth en GEMINI_NOTEBOOK_TOKEN (Google no acepta llaves API);
+│       │   proyecto opcional en GEMINI_NOTEBOOK_PROJECT. Nunca se sube al repo.
+│       ├── LICENCIA: código propio de E&F (sin archivo de licencia ni README, por regla).
+│       └── Cómo usar: import { crearCliente } from './kit-n1/index.js'.
 │
 ├── 4. PROGRAMAS GRATUITOS DISPONIBLES (fuera del repo, para usar)
 │   ├── 3D y diseño técnico

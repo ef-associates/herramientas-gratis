@@ -2,3 +2,4 @@ editor-ef - Para escribir, editar y publicar libros.
 orden-disco-ef - Para ordenar discos duros: documentos, Excel, diseños, fotos y videos.
 revisor-ef - Para revisar si una app o página funciona bien y corregirla.
 impronta-ef - Para estudiar el producto de otro y lanzar nuestra propia versión con nuestra marca.
+kit-n1 - Para manejar cuadernos de Gemini Notebook desde nuestras apps.
