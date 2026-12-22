@@ -21,6 +21,18 @@ Actualización: 22/12/2026 (se revisa cada 3 días)
 │
 ├── 3. HERRAMIENTAS EN ESTE REPOSITORIO   (lista corta en HERRAMIENTAS.txt)
 │   │
+│   ├── juegos-ef — v1.0 (22/12/2026) — videojuegos para vender
+│   │   ├── Uso: hacer juegos en Godot, Unity, Unreal, Phaser, three.js, PixiJS, Roblox,
+│   │   │   pygame y más; mecánicas, arte, sonido, IA, géneros y publicación en Steam o itch.io.
+│   │   ├── Entrada única: herramientas/juegos-ef/SKILL.md (83 skills en skills/).
+│   │   ├── LICENCIA: Apache 2.0 (awesome-gamedev-agent-skills, commit 2edd54a), en licencias/.
+│   │   └── Cómo usar: copiar juegos-ef/ a la carpeta de skills y pedir "hazme un juego".
+│   │
+│   ├── claude-code-game-studios — skills-reformadas/ (22/12/2026) — plantilla de estudio
+│   │   ├── Uso: base para juegos grandes, un repo por juego, con 49 agentes y hooks.
+│   │   ├── Reforma: se quitó el hook que se conectaba a GitHub en cada sesión.
+│   │   └── LICENCIA: MIT (Donchitos, commit abc0de7). Detalle en README-EF.md.
+│   │
 │   ├── revisor-ef — v1.0 (19/12/2026) — control de calidad y corrección
 │   │   ├── Uso: ver si una app o web funciona, informe de fallas con capturas y pasos,
 │   │   │   quitar el aspecto de IA del diseño y corregir solo lo aprobado.

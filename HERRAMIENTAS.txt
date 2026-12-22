@@ -3,3 +3,5 @@ orden-disco-ef - Para ordenar discos duros: documentos, Excel, diseños, fotos y
 revisor-ef - Para revisar si una app o página funciona bien y corregirla.
 impronta-ef - Para estudiar el producto de otro y lanzar nuestra propia versión con nuestra marca.
 kit-n1 - Para manejar cuadernos de Gemini Notebook desde nuestras apps.
+juegos-ef - Para hacer videojuegos para vender en cualquier motor y publicarlos.
+claude-code-game-studios (skills-reformadas) - Plantilla de estudio de juegos con 49 agentes, para juegos grandes.
