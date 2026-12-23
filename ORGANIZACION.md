@@ -21,6 +21,11 @@ Actualización: 22/12/2026 (se revisa cada 3 días)
 │
 ├── 3. HERRAMIENTAS EN ESTE REPOSITORIO   (lista corta en HERRAMIENTAS.txt)
 │   │
+│   ├── Skills externas instaladas directo (23/12/2026, revisadas, sin riesgo; no se copian aquí):
+│   │   ├── video-shotcraft (Vincentwei1021, Apache 2.0, ea1eaab) · claude-animated-shorts (mromidev, MIT, e3b817b)
+│   │   ├── cinematic-film (Moh4696/cinematic-skill, MIT, bf43556) · agent-skills (addyosmani, MIT, 702dac3)
+│   │   └── Están en Codex, OpenCode y Antigravity. Remotion: gratis para personas y empresas chicas.
+│   │
 │   ├── tutorial-app-ef — v1.0 (23/12/2026) — videos tutoriales de apps
 │   │   ├── Uso: grabar la app en pantalla escena por escena y narrarla (Playwright + Piper + FFmpeg).
 │   │   └── Cómo usar: copiar tutorial-app-ef/ a la carpeta de skills; correr grabar.py con un guion.json.
