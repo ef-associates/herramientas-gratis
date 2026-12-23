@@ -9,3 +9,4 @@ markitdown-ef - Para convertir PDF, Word, Excel y otros a texto limpio y gastar 
 
 IDEAS DE APPS (carpeta ideas/)
 asistente-jarvis - Asistente personal con voz que lee correo y calendario, con IA local gratis y una IA potente solo para lo difícil.
+egm-ef - Para revisar planes de apps con revisores sin contexto (método Elefante-Pececito de Google) antes de construir.

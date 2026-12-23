@@ -21,6 +21,11 @@ Actualización: 22/12/2026 (se revisa cada 3 días)
 │
 ├── 3. HERRAMIENTAS EN ESTE REPOSITORIO   (lista corta en HERRAMIENTAS.txt)
 │   │
+│   ├── egm-ef — v1.0 (22/12/2026) — planes revisados antes de construir
+│   │   ├── Uso: idea a plan, revisión de diseño o documento con revisores sin contexto.
+│   │   ├── Base: Elephant-Goldfish Model de Google (Apache 2.0, commit b60338c), sin pruebas ni evaluaciones.
+│   │   └── Cómo usar: copiar egm-ef/ a la carpeta de skills y pedir "revisa este plan".
+│   │
 │   ├── markitdown-ef — v1.0 (22/12/2026) — ahorro de tokens con documentos
 │   │   ├── Uso: convertir PDF, Word, Excel, PowerPoint, HTML o EPUB a Markdown antes de leerlos.
 │   │   ├── Base: MarkItDown de Microsoft (MIT), instalado con pip; sin complementos que suban archivos.
