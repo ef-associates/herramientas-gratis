@@ -17,3 +17,9 @@ Fecha: 22/12/2026. Estado: idea, sin construir. Lo de los reels son afirmaciones
 - Comprobar el repositorio oficial de OpenJarvis: autor real, licencia, estado y requisitos.
 - Elegir el modelo local gratuito y el motor (Ollama u otro).
 - Definir qué datos del usuario toca (correo, calendario) y que nada salga del equipo sin permiso.
+
+## Ideas sumadas (reel de Adriano, Software & IA, 22/12/2026, sin comprobar)
+- Project NOMAD: Wikipedia, mapas, cursos y una IA en la computadora, sin internet. Sirve para el modo sin conexión del asistente.
+- Omi: IA que escucha conversaciones, las resume y dice qué hacer. Sirve para resúmenes de reuniones (solo con permiso de todos los presentes).
+- Upscayl: agranda fotos pixeladas sin perder calidad. Útil para orden-disco-ef y para el material de la iglesia.
+- Descartados para nuestras apps: GHunt (busca datos de cuentas de Gmail ajenas) y OpenHaystack (rastreo con chips): sirven para vigilar personas.
