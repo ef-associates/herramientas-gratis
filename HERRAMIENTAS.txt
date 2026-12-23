@@ -5,3 +5,4 @@ impronta-ef - Para estudiar el producto de otro y lanzar nuestra propia versión
 kit-n1 - Para manejar cuadernos de Gemini Notebook desde nuestras apps.
 juegos-ef - Para hacer videojuegos para vender en cualquier motor y publicarlos.
 claude-code-game-studios (skills-reformadas) - Plantilla de estudio de juegos con 49 agentes, para juegos grandes.
+markitdown-ef - Para convertir PDF, Word, Excel y otros a texto limpio y gastar menos tokens.

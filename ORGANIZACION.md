@@ -21,6 +21,11 @@ Actualización: 22/12/2026 (se revisa cada 3 días)
 │
 ├── 3. HERRAMIENTAS EN ESTE REPOSITORIO   (lista corta en HERRAMIENTAS.txt)
 │   │
+│   ├── markitdown-ef — v1.0 (22/12/2026) — ahorro de tokens con documentos
+│   │   ├── Uso: convertir PDF, Word, Excel, PowerPoint, HTML o EPUB a Markdown antes de leerlos.
+│   │   ├── Base: MarkItDown de Microsoft (MIT), instalado con pip; sin complementos que suban archivos.
+│   │   └── Cómo usar: copiar markitdown-ef/ a la carpeta de skills de cada IA.
+│   │
 │   ├── juegos-ef — v1.0 (22/12/2026) — videojuegos para vender
 │   │   ├── Uso: hacer juegos en Godot, Unity, Unreal, Phaser, three.js, PixiJS, Roblox,
 │   │   │   pygame y más; mecánicas, arte, sonido, IA, géneros y publicación en Steam o itch.io.
