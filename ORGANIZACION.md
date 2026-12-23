@@ -21,6 +21,10 @@ Actualización: 22/12/2026 (se revisa cada 3 días)
 │
 ├── 3. HERRAMIENTAS EN ESTE REPOSITORIO   (lista corta en HERRAMIENTAS.txt)
 │   │
+│   ├── tutorial-app-ef — v1.0 (23/12/2026) — videos tutoriales de apps
+│   │   ├── Uso: grabar la app en pantalla escena por escena y narrarla (Playwright + Piper + FFmpeg).
+│   │   └── Cómo usar: copiar tutorial-app-ef/ a la carpeta de skills; correr grabar.py con un guion.json.
+│   │
 │   ├── egm-ef — v1.0 (22/12/2026) — planes revisados antes de construir
 │   │   ├── Uso: idea a plan, revisión de diseño o documento con revisores sin contexto.
 │   │   ├── Base: Elephant-Goldfish Model de Google (Apache 2.0, commit b60338c), sin pruebas ni evaluaciones.

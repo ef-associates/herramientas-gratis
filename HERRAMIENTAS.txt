@@ -7,6 +7,7 @@ juegos-ef - Para hacer videojuegos para vender en cualquier motor y publicarlos.
 claude-code-game-studios (skills-reformadas) - Plantilla de estudio de juegos con 49 agentes, para juegos grandes.
 markitdown-ef - Para convertir PDF, Word, Excel y otros a texto limpio y gastar menos tokens.
 egm-ef - Para revisar planes de apps con revisores sin contexto (método Elefante-Pececito de Google) antes de construir.
+tutorial-app-ef - Para grabar videos tutoriales de pantalla de las apps, con narración.
 
 IDEAS DE APPS (carpeta ideas/)
 asistente-jarvis - Asistente personal con voz que lee correo y calendario, con IA local gratis y una IA potente solo para lo difícil.
