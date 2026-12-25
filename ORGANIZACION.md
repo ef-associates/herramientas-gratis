@@ -1,7 +1,7 @@
 ORGANIZACIÓN PÚBLICA
 HERRAMIENTAS GRATIS — guía de lo disponible para usar
 Repositorio público: sin cuentas, correos, claves ni datos internos
-Actualización: 22/12/2026 (se revisa cada 3 días)
+Actualización: 25/12/2026 (se revisa cada 3 días)
 │
 ├── 1. PARA QUÉ SIRVE
 │   ├── Tener a mano, en un solo lugar, todo lo gratuito y libre que se puede reutilizar
@@ -28,7 +28,11 @@ Actualización: 22/12/2026 (se revisa cada 3 días)
 │   │
 │   ├── tutorial-app-ef — v1.0 (23/12/2026) — videos tutoriales de apps
 │   │   ├── Uso: grabar la app en pantalla escena por escena y narrarla (Playwright + Piper + FFmpeg).
+│   │   ├── LICENCIA: código propio de E&F; Playwright (Apache 2.0), Piper (MIT) y FFmpeg (LGPL/GPL) aparte.
 │   │   └── Cómo usar: copiar tutorial-app-ef/ a la carpeta de skills; correr grabar.py con un guion.json.
+│   │
+│   ├── ideas/ — ideas de apps, sin construir (no son herramientas todavía)
+│   │   └── asistente-jarvis.md (22/12/2026) → asistente con voz, IA local gratis y una potente solo para lo difícil.
 │   │
 │   ├── egm-ef — v1.0 (22/12/2026) — planes revisados antes de construir
 │   │   ├── Uso: idea a plan, revisión de diseño o documento con revisores sin contexto.
@@ -37,7 +41,8 @@ Actualización: 22/12/2026 (se revisa cada 3 días)
 │   │
 │   ├── markitdown-ef — v1.0 (22/12/2026) — ahorro de tokens con documentos
 │   │   ├── Uso: convertir PDF, Word, Excel, PowerPoint, HTML o EPUB a Markdown antes de leerlos.
-│   │   ├── Base: MarkItDown de Microsoft (MIT), instalado con pip; sin complementos que suban archivos.
+│   │   ├── Base: MarkItDown de Microsoft (MIT, 0.1.10 en PyPI al 25/12/2026), instalado con pip;
+│   │   │   sin complementos que suban archivos.
 │   │   └── Cómo usar: copiar markitdown-ef/ a la carpeta de skills de cada IA.
 │   │
 │   ├── juegos-ef — v1.0 (22/12/2026) — videojuegos para vender
